@@ -12,5 +12,6 @@ totalMarksScoredInPython= 99
 TotalAmount= 1000
 TotalMarksScored= 99
 totalMarksScoredInPython= 99
-summary_of_variable_naming_convetions=3
+
+
 
